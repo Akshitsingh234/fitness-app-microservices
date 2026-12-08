@@ -1,169 +1,121 @@
-This is the Official repository of **Java Spring Boot AI Full Stack Microservices Course: Building Fitness Application** from [EmbarkX.com](https://embarkx.com)
+# 🏋️ AI-Powered Fitness Application with Spring Boot, AI and Microservices
 
-# 🏋️ Building a Fitness Application with Spring Boot, AI and Microservices
+A full-stack fitness application developed using **Java, Spring Boot, Microservices, React, and AI integration**. This project focuses on building a scalable fitness platform where users can manage their activities and receive AI-powered fitness insights and recommendations.
 
-This repository contains the complete source code for the fitness application built step by step, for free, on the EmbarkX YouTube channel. It brings together Spring Boot, microservices, AI and a full stack frontend in one real-world project you can learn from and showcase.
+## 🚀 Project Overview
 
-## 🚀 How to Use This Repository
+This application follows a microservices architecture, with separate services responsible for user management, fitness activity tracking, and AI-based activity analysis.
 
-- 💻 Clone the repo and follow along with the videos.
-- 🧪 Run each service locally and explore how they work together.
-- 💼 Once it runs, customize it and add it to your resume and GitHub profile.
-- ⭐ **Star this repo** to get notified about updates.
+## 🛠️ Tech Stack
 
-## 🧠 Want to Go Deeper?
+- **Backend:** Java, Spring Boot, Spring Cloud
+- **Frontend:** React.js
+- **Databases:** PostgreSQL, MongoDB
+- **Service Discovery:** Netflix Eureka
+- **API Gateway:** Spring Cloud Gateway
+- **Configuration Management:** Spring Cloud Config Server
+- **Message Broker:** RabbitMQ
+- **Communication:** REST APIs, Asynchronous Messaging
+- **AI Integration:** AI-powered activity analysis and recommendations
+- **Build Tool:** Maven
 
-Enjoyed building this? These courses take the same skills to production level:
+## 🧱 Microservices Architecture
 
-### [Spring Boot eCommerce Microservices Masterclass](https://link.embarkx.com/microservices) (70+ Hours)
-Transform a monolithic eCommerce app into a production-ready microservices system with Spring Cloud, Docker, Kafka, Kubernetes and distributed tracing.
+The application consists of the following microservices:
 
-### [AI-Powered Applications](https://embarkx.com/spring-ai)
-Build production-ready AI apps with Spring AI 2.0 and Spring Boot 4, from your first ChatClient call to a full streaming chatbot.
+| Service | Description |
+|---|---|
+| User Service | Handles user registration and user-related information |
+| Activity Service | Manages and stores users' fitness activities |
+| AI Service | Analyzes fitness activities and generates AI-powered recommendations |
+| API Gateway | Acts as a single entry point for client requests |
+| Eureka Server | Handles service registration and discovery |
+| Config Server | Provides centralized configuration management |
 
----
+## ✨ Key Features
 
-# The Complete Java Developer Roadmap: Core Engineering to AI-Native Systems
+- User registration and management.
+- Fitness activity tracking and management.
+- AI-powered fitness activity analysis.
+- Personalized fitness recommendations.
+- Microservices-based backend architecture.
+- Service discovery using Netflix Eureka.
+- Centralized configuration using Spring Cloud Config.
+- API routing using Spring Cloud Gateway.
+- Asynchronous communication using RabbitMQ.
+- Integration of PostgreSQL and MongoDB.
+- React-based frontend.
 
-This project is one part of a bigger path. The EmbarkX roadmap offers **300+ hours of hands-on, project-based content**: start with production-grade Java, Spring Boot, microservices and DevOps, then layer in AI tools, frameworks and multi-agent systems built specifically for the Java ecosystem.
+## 🔄 Application Workflow
 
-> 🎓 All courses below are available in **Udemy Business**. If your company has a subscription, you get **FREE** access.
->
-> 🗺️ See the full interactive roadmap with the latest coupons at **[embarkx.com/roadmap](https://embarkx.com/roadmap)**
+1. Users interact with the application through the React frontend.
+2. API Gateway routes incoming requests to the appropriate microservice.
+3. User Service manages user-related operations.
+4. Activity Service handles fitness activity data.
+5. RabbitMQ enables asynchronous communication between services.
+6. AI Service processes activity information and generates AI-based insights.
+7. Users receive personalized fitness recommendations.
 
-```mermaid
-flowchart LR
-    A[Spring Boot] --> B[Microservices] --> C[DevOps] --> D[Use AI] --> E[Build with AI] --> F[Architect Agents]
-```
+## ⚙️ How to Run the Project
 
----
+### Prerequisites
 
-## 🧱 Phase 1: Core Engineering Path
+- Java JDK
+- Maven
+- Node.js and npm
+- PostgreSQL
+- MongoDB
+- RabbitMQ
 
-Production-grade Java, Spring Boot, microservices and cloud deployment. The skills every backend role demands.
+### Backend Setup
 
-### Step 1: [Java Spring Boot Full Stack eCommerce](https://link.embarkx.com/spring-boot) (90+ Hours)
-Build a full-featured eCommerce app from scratch: REST APIs, Spring Security with JWT, the DTO pattern, AWS deployment, then a JavaScript and React frontend to tie it all together.
+1. Clone the repository:
 
-`Spring Boot` `Spring Data JPA` `Spring Security 7` `JWT` `REST API` `React` `AWS`
+   ```bash
+   git clone <your-repository-url>
+   ```
 
-### Step 2: [Spring Boot eCommerce Microservices Masterclass](https://link.embarkx.com/microservices) (70+ Hours)
-Transform a monolithic eCommerce app into a production-ready microservices system with Spring Cloud, Docker, Kafka, Kubernetes and distributed tracing.
+2. Open the project in IntelliJ IDEA.
 
-`Microservices` `Spring Cloud` `Docker` `Kubernetes` `RabbitMQ` `Kafka` `Zipkin`
+3. Configure the required database and service properties in the respective `application.properties` files.
 
-### Step 3: [Full Stack AI DevOps for Software Developers (AWS, Azure, GCP)](https://link.embarkx.com/devops) (40+ Hours)
-Docker, Kubernetes, CI/CD pipelines and Infrastructure as Code. Deploy real Spring Boot apps across all three major cloud platforms.
+4. Start the services in the following order:
 
-`Docker` `Kubernetes` `CI/CD` `Terraform` `GitHub Actions` `AWS` `Azure` `GCP`
+   - Config Server
+   - Eureka Server
+   - User Service
+   - Activity Service
+   - AI Service
+   - API Gateway
 
----
+### Frontend Setup
 
-## 🤖 Phase 2: The AI Roadmap for Java Developers
+1. Navigate to the frontend directory.
+2. Install dependencies:
 
-From using AI tools daily to architecting multi-agent systems, all grounded in the Java ecosystem you already know.
+   ```bash
+   npm install
+   ```
 
-**Use AI → Build with AI → Architect AI Systems**
+3. Start the frontend:
 
-### 01 · Use AI: [AI Productivity for Developers](https://embarkx.com/ai-productivity)
-Master the AI tools that make you a far more productive Java developer, and build AI agents that do real engineering work.
+   ```bash
+   npm run dev
+   ```
 
-`Claude Code` `Cursor` `MCP` `Agentic Workflows` `GitHub Copilot` `n8n`
+## 📚 Key Learnings
 
-**Outcome:** Ship faster, write better code, spend less time on boilerplate.
+- Building microservices using Spring Boot and Spring Cloud.
+- Implementing service discovery with Netflix Eureka.
+- Managing configurations using Spring Cloud Config.
+- Implementing API Gateway for request routing.
+- Understanding asynchronous communication with RabbitMQ.
+- Working with relational and NoSQL databases.
+- Integrating AI capabilities into Spring Boot applications.
+- Connecting React frontend with Spring Boot backend services.
 
-### 02 · Build with AI: [AI-Powered Applications](https://embarkx.com/spring-ai)
-Go beyond using AI tools and build production-ready AI applications, from your first ChatClient call to a full streaming chatbot.
+## 👨‍💻 Author
 
-`Spring AI 2.0` `Spring Boot 4` `Advisors` `RAG + pgvector` `Tool Calling` `AI Agents` `MCP`
+**Akshit Singh**
 
-**Outcome:** Build Java apps that use LLMs as a core component, not a bolt-on.
-
-### 03 · Architect Agents: [Multi-Agent Systems](https://embarkx.com/multi-agent)
-Design, build and orchestrate systems where multiple AI agents collaborate, all in Java.
-
-`Multi-Agent Patterns` `Agent Orchestration` `Observability`
-
-**Outcome:** Architect production-grade multi-agent systems, a rare skill set among Java developers today.
-
----
-
-## 🎯 Deep Dive Specializations
-
-Focused, project-based courses that go deeper on a single topic. Start anywhere based on your gap.
-
-| Course | Focus | Hours |
-|---|---|---|
-| [Full Stack Spring Security 7 + ReactJS, OAuth2, JWT](https://link.embarkx.com/spring-security) | Spring Security 7, OAuth2, JWT, MFA, React | 34+ |
-| [Java Programming for Beginners: Core Java Using IntelliJ](https://link.embarkx.com/java) | Java 17/21, OOP, IntelliJ | 63+ |
-| [Spring Data JPA & Hibernate: Basics to Advanced](https://embarkx.com/roadmap#specializations) | JPA, Hibernate, JPQL, Criteria API | 14+ |
-| [Master IntelliJ IDEA](https://link.embarkx.com/intellij) | IDE productivity for Java developers | 3+ |
-
----
-
-## 🌟 With All Our Courses You Gain Access To
-
-- 📝 **Notes:** Detailed and downloadable notes to accompany each lesson.
-- 💻 **Source Code:** Full access to the source code used in the tutorials.
-- 🤔 **Doubt Solving:** Responsive instructor and community support.
-- 🎥 **High-Quality HD Videos:** Easy to understand, high-definition video tutorials.
-- 🔄 **Free Lifetime Updates:** Continuous updates to course content at no extra cost.
-
-## 📚 Why Choose This Roadmap?
-
-- **Production-ready, not tutorial-ready:** every course is built around real, deployable projects.
-- **One continuous path:** each course builds on the previous one, from core Java all the way to multi-agent AI systems.
-- **Java-native AI:** learn AI engineering with Spring AI and the tools you already use. No ecosystem switching required.
-- **For any stage:** whether you're a fresher starting with Java basics or a seasoned Spring Boot engineer going AI-native.
-
-## 🎁 More From EmbarkX
-
-- 💸 **[Monthly promo codes and free coupons](https://subscribe.embarkx.com/)**
-- 🧰 **[Free IntelliJ IDEA Ultimate](https://intellij.embarkx.com/)**
-- 🗺️ **[Interactive Developer Roadmap](https://embarkx.com/roadmap)**
-
-### Join Us Now!
-
-Start your journey today to become a production-ready Java engineer. Our community and instructors are here to support your learning every step of the way. **Enroll and start building your future, today!**
-
----
-
-# Usage Policy for Course Materials
-
-## Instructor Information
-
-**Instructor:** Faisal Memon  
-**Company:** [EmbarkX.com](http://www.embarkx.com)
-
-## Policy Overview
-
-This document outlines the guidelines and restrictions concerning the use of course materials provided by EmbarkX, including but not limited to PDF presentations, code samples, and video tutorials.
-
-### 1. Personal Use Only
-
-The materials provided in this course are intended for **your personal use only**. They are to be used solely for the purpose of learning and completing this course.
-
-### 2. No Unauthorized Sharing or Distribution
-
-You are **not permitted** to share, distribute, or publicly post any course materials on any websites, social media platforms, or other public forums without prior written consent from the instructor.
-
-### 3. Intellectual Property
-
-All course materials are protected by copyright laws and are the intellectual property of Faisal Memon and EmbarkX. Unauthorized use, reproduction, or distribution of these materials is **strictly prohibited**.
-
-### 4. Reporting Violations
-
-If you become aware of any unauthorized sharing or distribution of course materials, please report it immediately to [embarkxofficial@gmail.com](mailto:embarkxofficial@gmail.com).
-
-### 5. Legal Action
-
-We reserve the right to take legal action against individuals or entities found to be violating this usage policy.
-
-## Thank You
-
-Thank you for respecting these guidelines and helping us maintain the integrity of our course materials.
-
-## Contact Information
-
-- **Email:** [embarkxofficial@gmail.com](mailto:embarkxofficial@gmail.com)
-- **Website:** [www.embarkx.com](http://www.embarkx.com)
+Java Developer | Spring Boot | Microservices | React.js | AI Integration
